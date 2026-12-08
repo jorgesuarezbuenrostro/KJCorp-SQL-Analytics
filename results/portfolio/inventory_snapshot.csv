@@ -1,0 +1,26 @@
+product_id,product_name,stock,update_date,review_flag
+4,Solar Inverter 5000W,30,2025-03-24 12:00:00,review
+13,Biometric Lock,30,2025-03-24 12:00:00,review
+20,Solar Panel 400W,30,2025-03-24 12:00:00,review
+11,Solar Battery 100Ah,40,2025-03-24 12:00:00,above_example_threshold
+19,Solar Charge Controller,40,2025-03-24 12:00:00,above_example_threshold
+2,Digital Lock,50,2025-03-24 12:00:00,above_example_threshold
+3,Solar Panel 200W,50,2025-03-24 12:00:00,above_example_threshold
+12,Solar Panel 300W,50,2025-03-24 12:00:00,above_example_threshold
+17,Bathtub Faucet,50,2025-03-24 12:00:00,above_example_threshold
+21,Keyless Entry Lock,50,2025-03-24 12:00:00,above_example_threshold
+25,Towel Rack Chrome,50,2025-03-24 12:00:00,above_example_threshold
+9,Shower Set Chrome,60,2025-03-24 12:00:00,above_example_threshold
+14,Wireless Alarm System,60,2025-03-24 12:00:00,above_example_threshold
+18,Shower Head Rain,60,2025-03-24 12:00:00,above_example_threshold
+22,Surveillance Camera,60,2025-03-24 12:00:00,above_example_threshold
+10,Faucet Modern,70,2025-03-24 12:00:00,above_example_threshold
+16,Angle Grinder 1200W,70,2025-03-24 12:00:00,above_example_threshold
+23,Jigsaw 800W,70,2025-03-24 12:00:00,above_example_threshold
+6,Security Camera 4K,80,2025-03-24 12:00:00,above_example_threshold
+15,Circular Saw 1500W,80,2025-03-24 12:00:00,above_example_threshold
+24,Impact Wrench,80,2025-03-24 12:00:00,above_example_threshold
+8,Hammer Drill 1000W,90,2025-03-24 12:00:00,above_example_threshold
+1,Solar Panel 100W,100,2025-03-24 12:00:00,above_example_threshold
+5,Smart Lock Pro,100,2025-03-24 12:00:00,above_example_threshold
+7,Drill Machine 800W,120,2025-03-24 12:00:00,above_example_threshold

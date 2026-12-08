@@ -1,0 +1,31 @@
+digraph KJCorp {
+graph [rankdir=TB, bgcolor="white", ranksep=0.65, nodesep=0.30, splines=polyline, pad=0.25, fontname="DejaVu Sans", fontsize=20, label="KJCorp relational model: selected columns", labelloc=t];
+node [shape=record, style="rounded,filled", fillcolor="#eef5f8", color="#6b899b", fontname="DejaVu Sans", fontsize=12, margin="0.12,0.08"];
+edge [color="#688392", arrowsize=0.7];
+Company [label="{Company|company_id PK\lname\l}", fillcolor="#1d5b83", fontcolor="white"];
+Suppliers [label="{Suppliers|supplier_id PK\lcompany_id FK\lname\l}"];
+Categories [label="{Categories|category_id PK\lname\l}"];
+Products [label="{Products|product_id PK\lcompany_id FK\lcategory_id FK\lsupplier_id FK\lname\lprice\l}"];
+Inventory [label="{Inventory|inventory_id PK\lproduct_id FK\lstock\l}"];
+Customers [label="{Customers|customer_id PK\lcompany_id FK\lname\l}"];
+Sales [label="{Sales|sale_id PK\lcompany_id FK\lcustomer_id FK\lsale_date\ltotal\lpayment_status\l}"];
+Sales_Details [label="{Sales_Details|detail_id PK\lsale_id FK\lproduct_id FK\lquantity\lunit_price\lsubtotal\l}"];
+Payments [label="{Payments|payment_id PK\lsale_id FK\lamount_paid\lpayment_date\l}"];
+Employees [label="{Employees|employee_id PK\lcompany_id FK\lname\lposition\l}"];
+{rank=same; Categories; Suppliers; Customers; Employees;}
+{rank=same; Products; Sales;}
+{rank=same; Inventory; Sales_Details; Payments;}
+Company -> Suppliers;
+Categories -> Products;
+Suppliers -> Products;
+Company -> Products;
+Products -> Inventory;
+Company -> Customers;
+Customers -> Sales;
+Company -> Sales;
+Products -> Sales_Details;
+Sales -> Sales_Details;
+Sales -> Payments;
+Company -> Employees;
+Company -> Categories [style=invis];
+}

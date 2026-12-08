@@ -1,0 +1,26 @@
+product_id,product_name,category,units_sold,recorded_line_value
+1,Solar Panel 100W,Solar Energy,21,3150.0
+5,Smart Lock Pro,Security,21,3150.0
+9,Shower Set Chrome,Bathroom,21,1050.0
+2,Digital Lock,Security,14,3500.0
+3,Solar Panel 200W,Solar Energy,14,4200.0
+4,Solar Inverter 5000W,Solar Energy,14,16800.0
+6,Security Camera 4K,Security,14,3500.0
+7,Drill Machine 800W,Hardware,14,1120.0
+8,Hammer Drill 1000W,Hardware,14,1680.0
+10,Faucet Modern,Bathroom,14,980.0
+11,Solar Battery 100Ah,Solar Energy,14,4200.0
+12,Solar Panel 300W,Solar Energy,14,4900.0
+13,Biometric Lock,Security,14,5600.0
+14,Wireless Alarm System,Security,14,2800.0
+15,Circular Saw 1500W,Hardware,14,2100.0
+16,Angle Grinder 1200W,Hardware,14,1820.0
+17,Bathtub Faucet,Bathroom,14,1260.0
+18,Shower Head Rain,Bathroom,14,840.0
+19,Solar Charge Controller,Solar Energy,14,1400.0
+20,Solar Panel 400W,Solar Energy,14,6300.0
+21,Keyless Entry Lock,Security,13,4550.0
+22,Surveillance Camera,Security,13,2340.0
+23,Jigsaw 800W,Hardware,13,1170.0
+24,Impact Wrench,Hardware,13,1820.0
+25,Towel Rack Chrome,Bathroom,13,520.0

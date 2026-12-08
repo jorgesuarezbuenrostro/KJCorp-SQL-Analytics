@@ -1,0 +1,5 @@
+category_id,category,sale_lines,units_sold,recorded_line_value
+1,Solar Energy,98,105,40950.0
+2,Security,96,103,25440.0
+3,Hardware,82,82,9710.0
+4,Bathroom,69,76,4650.0

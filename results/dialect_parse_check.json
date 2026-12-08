@@ -1,0 +1,7 @@
+{
+  "dialect": "mysql",
+  "parsed_statements": 313,
+  "parser": "sqlglot",
+  "syntax_parse_status": "passed",
+  "native_mysql_execution_performed": false
+}

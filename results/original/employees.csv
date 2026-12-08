@@ -1,0 +1,10 @@
+employee_id,company_id,name,position,salary,hire_date
+1,1,Ana Gomez,Sales Manager,3000.0,2020-01-15
+2,1,Luis Ramirez,Support Technician,1500.0,2021-05-10
+3,1,Carlos Mendoza,Sales Representative,2000.0,2022-03-15
+4,1,Ana Silva,Marketing Manager,3500.0,2021-07-10
+5,1,Luis Torres,IT Support,1800.0,2023-01-20
+6,1,Maria Fernandez,Accountant,2500.0,2020-11-05
+7,1,Jorge Ramirez,Warehouse Manager,2200.0,2022-09-12
+8,1,Sofia Gomez,Customer Support,1500.0,2023-05-01
+9,1,Pedro Castro,Logistics Coordinator,2300.0,2021-12-18

@@ -1,0 +1,37 @@
+{
+  "execution_status": "passed",
+  "execution_engine": "SQLite compatibility edition",
+  "sqlite_version": "3.53.1",
+  "python_version": "3.12.16",
+  "native_mysql_execution_performed": false,
+  "data": "course-simulated records",
+  "technical_snapshot": "2025-03-24 12:00:00",
+  "table_counts": {
+    "Company": 1,
+    "Suppliers": 10,
+    "Categories": 4,
+    "Products": 25,
+    "Inventory": 25,
+    "Customers": 78,
+    "Sales": 138,
+    "Sales_Details": 345,
+    "Payments": 138,
+    "Employees": 9
+  },
+  "original_queries_executed": 10,
+  "portfolio_queries_executed": 9,
+  "foreign_key_violations": 0,
+  "orphan_insert_rejected": true,
+  "recorded_invoice_value": 98250,
+  "recorded_line_value": 80750,
+  "recorded_payments": 61950,
+  "currency": "not specified in the course materials",
+  "data_quality_observations": {
+    "invoice_header_line_variances": 126,
+    "line_arithmetic_errors": 0,
+    "payment_status_variances": 25,
+    "duplicate_customer_name_groups": 13,
+    "customer_groups_by_name": 63,
+    "customer_groups_by_id": 78
+  }
+}
